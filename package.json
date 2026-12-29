@@ -1,0 +1,26 @@
+{
+  "name": "attendance-tracker",
+  "version": "1.1.0",
+  "description": "Staff attendance & daily achievement tracker with an admin dashboard, monthly matrix, RTL Excel export and LAN QR access.",
+  "main": "server.js",
+  "private": true,
+  "license": "MIT",
+  "author": "Hussam Orabi",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "dev": "node --no-warnings --watch server.js",
+    "seed": "node --no-warnings scripts/seed-demo.js",
+    "reset": "node scripts/reset-db.js",
+    "check": "node --check server.js && node --check db.js && node --check excel.js && node --check public/app.js && node --check scripts/seed-demo.js && node --check scripts/reset-db.js"
+  },
+  "keywords": ["attendance", "timesheet", "express", "sqlite", "exceljs", "rtl", "arabic"],
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "qrcode": "^1.5.4"
+  }
+}
