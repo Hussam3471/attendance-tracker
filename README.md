@@ -50,7 +50,7 @@
 
 ### Install & run
 ```bash
-git clone https://github.com/USERNAME/attendance-tracker.git
+git clone https://github.com/Hussam3471/attendance-tracker.git
 cd attendance-tracker
 npm install
 npm start
@@ -107,4 +107,4 @@ attendance-tracker/
 
 ## Author
 
-**Hussam Orabi** — [GitHub](https://github.com/USERNAME) · [LinkedIn](LINKEDIN_URL)
+**Hussam Orabi** — [GitHub](https://github.com/Hussam3471) · [LinkedIn](https://www.linkedin.com/in/hussam-orabi-947a31197/)
